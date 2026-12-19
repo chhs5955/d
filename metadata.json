@@ -1,0 +1,6 @@
+{
+  "name": "감자도리 방명록",
+  "description": "로그인 없이 누구나 한 줄 인사를 남기고 최신순으로 볼 수 있는 깔끔한 카드형 방명록입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
